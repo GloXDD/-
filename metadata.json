@@ -1,0 +1,5 @@
+{
+  "name": "双重健康管家 (Brain-Meniere Health Manager)",
+  "description": "专为脑梗与梅尼埃尔症患者设计的健康管理应用，提供低钠食谱生成与药物安全查询。",
+  "requestFramePermissions": []
+}
